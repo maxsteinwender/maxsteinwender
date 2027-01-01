@@ -7,7 +7,7 @@
 
 # Hi, I'm Max
 
-Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer and have spent over seven years making complicated banking software simpler.
+Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer and have spent over seven years making complicated banking software simpler. I also co-run [Ark Department](https://arkdepartment.ai), where I turn ideas into working products with AI.
 
 ## What I'm building
 
