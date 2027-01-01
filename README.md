@@ -21,7 +21,7 @@ An agentic engineering studio from Austria.
 One check-in question a day that makes your daily better.
 
 **[maxsteinwender.com](https://maxsteinwender.com)**<br>
-My personal website, drawn in crayon and built with Astro.
+My personal website, soon with projects, writing and a playground.
 
 ## What I work with
 
