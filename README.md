@@ -12,7 +12,7 @@ Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer 
 ## What I'm building
 
 **[Bosun](https://github.com/maxsteinwender/bosun)**<br>
-A native Mac app that shows the tickets in your Git repos as a Kanban board.
+A native Mac app that shows the Markdown tickets in your Git repos as a Kanban board.
 
 **[Ark Department](https://arkdepartment.ai)**<br>
 An agentic engineering studio from Austria.
