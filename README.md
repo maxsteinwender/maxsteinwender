@@ -26,13 +26,14 @@ My projects, writing and a playground for everything in between.
 ## What I work with
 
 ![Figma](assets/tools/figma.svg)
+![Framer](assets/tools/framer.svg)
 ![Claude Code](assets/tools/claude-code.svg)
 ![Next.js](assets/tools/next-js.svg)
 ![Astro](assets/tools/astro.svg)
 ![Three.js](assets/tools/three-js.svg)
+![SwiftUI](assets/tools/swiftui.svg)
 ![Sanity](assets/tools/sanity.svg)
 ![Cloudflare](assets/tools/cloudflare.svg)
 ![n8n](assets/tools/n8n.svg)
-![SwiftUI](assets/tools/swiftui.svg)
 
 [Website](https://maxsteinwender.com) · [LinkedIn](https://www.linkedin.com/in/maxsteinwender) · [Email](mailto:hello@maxsteinwender.com)
