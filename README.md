@@ -21,7 +21,7 @@ An agentic engineering studio from Austria.
 One check-in question a day that makes your daily better.
 
 **[maxsteinwender.com](https://maxsteinwender.com)**<br>
-My personal website, soon with projects, writing and a playground.
+My projects, writing and a playground for everything in between.
 
 ## What I work with
 
