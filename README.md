@@ -1,55 +1,27 @@
-<h1 align="left">Hey, I'm Max 👋</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/boat-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/boat-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boat-dark.webp">
+  <img src="assets/boat-light.webp" width="320" alt="A sailing boat on a lake, drawn in crayon">
+</picture>
 
-```
-╔══════════════════════════════════════════════════╗
-║                                                  ║
-║    ███╗   ███╗    ██╗    ███████╗████████╗       ║
-║    ████╗ ████║   ██╔╝    ██╔════╝╚══██╔══╝       ║
-║    ██╔████╔██║  ██╔╝     ███████╗   ██║          ║
-║    ██║╚██╔╝██║ ██╔╝      ╚════██║   ██║          ║
-║    ██║ ╚═╝ ██║██╔╝   ██╗ ███████║   ██║██╗       ║
-║    ╚═╝     ╚═╝╚═╝    ╚═╝ ╚══════╝   ╚═╝╚═╝       ║
-║                                                  ║
-║    > Designing interfaces for finance.           ║
-║    > Shipping products on the side.              ║
-║                                                  ║
-╚══════════════════════════════════════════════════╝
-```
+# Hi, I'm Max
 
----
+Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer at [zeb Consulting](https://zeb-consulting.com/) and have spent over seven years making complicated banking software simpler. With [Ark Department](https://arkdepartment.ai), I build products to the same standard. Just as particular about coffee.
 
-### About
+### What I'm building
 
-I'm a Product Designer at **applied by zeb**, designing interfaces for financial services by day. On the side, I run a small freelance studio (web, branding, social) and ship ideas I think are worth building. Based in Graz, Austria.
+**[Bosun](https://github.com/maxsteinwender/bosun)**<br>
+A native Mac app that shows the tickets in your Git repos as a Kanban board. Every ticket is a Markdown file, so you and your AI agents work on the same files. Open source.
 
+**[kamo.day](https://www.kamo.day)**<br>
+One check-in question a day that makes your daily better.
 
-[Portfolio](https://maxsteinwender.com) · [LinkedIn](https://www.linkedin.com/in/maxsteinwender) · [Email](mailto:hello@maxsteinwender.com)
+**[maxsteinwender.com](https://maxsteinwender.com)**<br>
+My website. The boat above lives there and follows the time of day in Graz.
 
----
+### What I work with
 
-### Currently Building
+Figma, Claude Code, Astro, Sanity, Cloudflare, Supabase, n8n and SwiftUI.
 
-- **[kamo.day](https://kamo.day)** — daily check-in questions for teams
-- **[Ark Department](https://github.com/arkdepartment/)** — shipping products with friends
-- **[maxsteinwender.com](https://maxsteinwender.com)** — personal website in Framer
-- **Personal Design System** — built from a Figma Kit
-
----
-
-### Stack
-
-**Design** &nbsp;
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-000000?style=flat-square&logo=framer&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-FFD02F?style=flat-square&logo=miro&logoColor=black)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-
-**Build & Ship** &nbsp;
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
----
-
-<sub>Based in Graz, Austria</sub>
+[Website](https://maxsteinwender.com) · [LinkedIn](https://www.linkedin.com/in/maxsteinwender) · [Email](mailto:hello@maxsteinwender.com)
