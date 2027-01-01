@@ -7,7 +7,7 @@
 
 # Hi, I'm Max
 
-Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer and have spent over seven years making complicated banking software simpler. With two friends, I run [Ark Department](https://arkdepartment.ai), where we work out how people and AI agents build software together.
+Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer and have spent over seven years making complicated banking software simpler.
 
 ## What I'm building
 
@@ -15,13 +15,13 @@ Designer and AI product builder in Graz, Austria. I'm a Senior Product Designer 
 A native Mac app that shows the tickets in your Git repos as a Kanban board.
 
 **[Ark Department](https://arkdepartment.ai)**<br>
-An agentic engineering studio from Austria, run by a team of three.
+An agentic engineering studio from Austria.
 
 **[kamo.day](https://www.kamo.day)**<br>
 One check-in question a day that makes your daily better.
 
 **[maxsteinwender.com](https://maxsteinwender.com)**<br>
-My website, where the boat above follows the time of day in Graz.
+My personal website, drawn in crayon and built with Astro.
 
 ## What I work with
 
